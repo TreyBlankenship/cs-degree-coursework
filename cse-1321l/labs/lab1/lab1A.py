@@ -3,7 +3,7 @@
 # Rewritten: December 2026
 #
 # Prints a rocket countdown across two lines.
-# Original had a syntax error in the third line that had to be found and corrected.
+# Original had a syntax error in line 20 that had to be found and corrected. It was missing the quotation mark at the end of the string.
 
 # ============================== Program Lab1A.py ============================ 
 
