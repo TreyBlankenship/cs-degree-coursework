@@ -8,18 +8,18 @@ cs-degree-coursework/
 ├── README.md
 ├── cse-1321l/
 │   ├── labs/
-│   │   ├─ lab1
+│   │   ├─ lab1/
 │   │   │  ├─ Lab1A.py
 │   │   │  ├─ Lab1B.py
 │   │   │  └─ Lab1C.py
-│   │   ├─ lab2
+│   │   ├─ lab2/
 │   │   │  ├─ Lab2A.py
 │   │   │  ├─ Lab2B.py
 │   │   │  └─ Lab2C.py
 │   │   └─ ...
 │   │   
 │   ├── assignments/
-│   │   ├─ assignment1
+│   │   ├─ assignment1/
 │   │   │  ├─ assignment1A.py
 │   │   │  ├─ assignment1B.py
 │   │   │  └─ assignment1C.py
