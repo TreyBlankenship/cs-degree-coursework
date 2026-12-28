@@ -3,7 +3,7 @@
 # Rewritten: December 2026
 #
 # Takes 2 user inputs and calculates miles per hour.
-# This assignment has a logic error that had to be found and corrected. Orginally in line 20 it would multiply the miles and gallons rather than dividing
+# This assignment has a logic error that had to be found and corrected. Orginally it would multiply the miles and gallons rather than dividing
 
 #============================ Program Lab1C.py ============================ 
 
