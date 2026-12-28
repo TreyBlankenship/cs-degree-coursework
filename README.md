@@ -29,6 +29,7 @@ cs-degree-coursework/
 ├── cse-1322l/
 └── ...
 ```
+Python files are lowercase following PEP 8's module naming. Java and C# files are PascalCase because the filename has to match the class name, and class names in those languages are PascalCase.
 ## Index
 | Course | Title | Language | Term |
 |---|---|---|---|
