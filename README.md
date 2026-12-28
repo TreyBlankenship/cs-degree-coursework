@@ -9,20 +9,20 @@ cs-degree-coursework/
 ├── cse-1321l/
 │   ├── labs/
 │   │   ├─ lab1/
-│   │   │  ├─ Lab1A.py
-│   │   │  ├─ Lab1B.py
-│   │   │  └─ Lab1C.py
+│   │   │  ├─ lab1a.py
+│   │   │  ├─ lab1b.py
+│   │   │  └─ lab1c.py
 │   │   ├─ lab2/
-│   │   │  ├─ Lab2A.py
-│   │   │  ├─ Lab2B.py
-│   │   │  └─ Lab2C.py
+│   │   │  ├─ lab2a.py
+│   │   │  ├─ lab2b.py
+│   │   │  └─ lab2c.py
 │   │   └─ ...
 │   │   
 │   ├── assignments/
 │   │   ├─ assignment1/
-│   │   │  ├─ assignment1A.py
-│   │   │  ├─ assignment1B.py
-│   │   │  └─ assignment1C.py
+│   │   │  ├─ assignment1a.py
+│   │   │  ├─ assignment1b.py
+│   │   │  └─ assignment1c.py
 │   │   └─ ...
 │   └─ ...
 │
