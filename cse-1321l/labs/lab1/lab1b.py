@@ -3,7 +3,7 @@
 # Rewritten: December 2026
 #
 # Takes a user input and prints a message.
-# Originally had a typo in line 16. It was originally rote and I had to correct it to wrote.
+# Originally had a typo saying 'rote' and I had to correct it to 'wrote'.
 
 # ============================== Program Lab1B.py ============================ 
 
