@@ -8,28 +8,29 @@ cs-degree-coursework/
 ├── README.md
 ├── cse-1321l/
 │   ├── labs/
-│   │   ├─ lab1/
-│   │   │  ├─ lab1a.py
-│   │   │  ├─ lab1b.py
-│   │   │  └─ lab1c.py
-│   │   ├─ lab2/
-│   │   │  ├─ lab2a.py
-│   │   │  ├─ lab2b.py
-│   │   │  └─ lab2c.py
-│   │   └─ ...
+│   │   ├── lab1/
+│   │   │   ├── lab1a.py
+│   │   │   ├── lab1b.py
+│   │   │   └──lab1c.py
+│   │   ├── lab2/
+│   │   │   ├── lab2a.py
+│   │   │   ├── lab2b.py
+│   │   │   └── lab2c.py
+│   │   └── ...
 │   │   
 │   ├── assignments/
-│   │   ├─ assignment1/
-│   │   │  ├─ assignment1a.py
-│   │   │  ├─ assignment1b.py
-│   │   │  └─ assignment1c.py
-│   │   └─ ...
-│   └─ ...
+│   │   ├── assignment1/
+│   │   │   ├── assignment1a.py
+│   │   │   ├── assignment1b.py
+│   │   │   └── assignment1c.py
+│   │   └── ...
+│   └── ...
 │
 ├── cse-1322l/
 └── ...
 ```
 Python files are lowercase following PEP 8's module naming. Java and C# files are PascalCase because the filename has to match the class name, and class names in those languages are PascalCase.
+
 ## Index
 | Course | Title | Language | Term |
 |---|---|---|---|
