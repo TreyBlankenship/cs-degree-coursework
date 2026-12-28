@@ -2,7 +2,7 @@
 # Lab: 3C
 # Rewritten: December 2026
 #
-# For this lab I had to take user input for number of each type of sandwhich, output how many of each, then calculate total cooking time.
+# For this lab I had to take user input for number of each type of sandwhich, output how many of each, then calculate total cooking time and output it.
 
 # Take the user input for number of each sandwhich
 small = int(input('Enter the number of small sandwiches: '))
