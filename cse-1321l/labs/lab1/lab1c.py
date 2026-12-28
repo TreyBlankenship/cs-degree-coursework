@@ -2,7 +2,7 @@
 # Lab: 1C
 # Rewritten: December 2026
 #
-# Takes 2 user inputs and calculates miles per hour.
+# Takes 2 user inputs and calculates miles per gallon.
 # This assignment has a logic error that had to be found and corrected. Orginally it would multiply the miles and gallons rather than dividing
 
 #============================ Program Lab1C.py ============================ 
