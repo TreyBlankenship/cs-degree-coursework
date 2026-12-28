@@ -6,22 +6,26 @@
 # The GPA is calculated from 'quality points' A=4, B=3, C=2, D=1, F=0.
 
 
-# Prompt the user for their course hours 
+# Prompt the user for their course hours, grade, and calculate the course point
 course1_hours = int(input('Course 1 hours: '))
-course1_grade = int(input('Grade for course 1: ')) * course1_hours
+course1_grade = int(input('Grade for course 1: '))
+course1_points = course1_grade * course1_hours
 
 course2_hours = int(input('Course 2 hours: '))
-course2_grade = int(input('Grade for course 2: ')) * course2_hours
+course2_grade = int(input('Grade for course 2: '))
+course2_points = course2_grade * course2_hours
 
 course3_hours = int(input('Course 3 hours: '))
-course3_grade = int(input('Grade for course 3: ')) * course3_hours
+course3_grade = int(input('Grade for course 3: '))
+course3_points = course3_grade * course3_hours
 
 course4_hours = int(input('Course 4 hours: '))
-course4_grade = int(input('Grade for course 4: ')) * course4_hours
+course4_grade = int(input('Grade for course 4: '))
+course4_points = course4_grade * course4_hours
 
 # Calculate total hours, total quality points, and GPA
 total_hours = course1_hours + course2_hours + course3_hours + course4_hours
-total_points = course1_grade + course2_grade + course3_grade + course4_grade
+total_points = course1_points + course2_points + course3_points + course4_points
 gpa = total_points / total_hours
 
 # Output the total hours, total quality points, and GPA
