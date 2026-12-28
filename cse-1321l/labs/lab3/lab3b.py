@@ -6,7 +6,7 @@
 # The GPA is calculated from 'quality points' A=4, B=3, C=2, D=1, F=0.
 
 
-# Prompt the user for their course hours, grade, and calculate the course point
+# Prompt the user for their course hours, grades, and calculate the course points
 course1_hours = int(input('Course 1 hours: '))
 course1_grade = int(input('Grade for course 1: '))
 course1_points = course1_grade * course1_hours
