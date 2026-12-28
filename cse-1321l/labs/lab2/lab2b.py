@@ -2,7 +2,7 @@
 # Lab: 2B
 # Rewritten: December 2026
 #
-# Create a diamond shape with _ and * that matched the sample output.
+# Create a diamond shape with _ and * that matches the sample output.
 
 print('___*___')
 print('__*_*__')
