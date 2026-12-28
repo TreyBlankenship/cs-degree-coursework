@@ -8,7 +8,7 @@
 owed = float(input('Amount owed: $'))
 apr = float(input('APR: '))
 
-# Calculate the Monthly Perentage Rate (MPR)
+# Calculate the Monthly Percentage Rate (MPR)
 mpr = apr / 12
 
 # Calculate the Minimum Payment

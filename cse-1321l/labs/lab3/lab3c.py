@@ -2,23 +2,23 @@
 # Lab: 3C
 # Rewritten: December 2026
 #
-# For this lab I had to take user input for number of each type of sandwhich, output how many of each, then calculate total cooking time and output it.
+# For this lab I had to take user input for number of each type of sandwich, output how many of each, then calculate total cooking time and output it.
 
-# Take the user input for number of each sandwhich
+# Take the user input for number of each sandwich
 small = int(input('Enter the number of small sandwiches: '))
 medium = int(input('Enter the number of medium sandwiches: '))
 large = int(input('Enter the number of large sandwiches: '))
 xl = int(input('Enter the number of extra-large sandwiches: '))
 print()
 
-# Output the total number of each sandwhich
+# Output the total number of each sandwich
 print(f"You've entered {small} small sandwiches.")
 print(f"You've entered {medium} medium sandwiches.")
 print(f"You've entered {large} large sandwiches.")
 print(f"You've entered {xl} extra-large sandwiches.")
 print()
 
-# Calculate total time to cook all the sandwhiches
+# Calculate total time to cook all the sandwiches
 small_time = small * 30
 medium_time = medium * 60
 large_time = large * 75

@@ -2,7 +2,7 @@
 # Lab: 2C
 # Rewritten: December 2026
 #
-# For this assignment I had to take a use input for height and width of a rectangle then calculate and output the area and perimiter.
+# For this assignment I had to take a user input for height and width of a rectangle then calculate and output the area and perimeter.
 
 # Ask the user for height and width
 width = int(input('Enter a width: '))
