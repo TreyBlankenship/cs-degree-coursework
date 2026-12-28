@@ -25,8 +25,8 @@ large_time = large * 75
 xl_time = xl * 135
 
 total_seconds = small_time + medium_time + large_time + xl_time
-minutes = int(total_seconds / 60)
-seconds = int(total_seconds % 60)
+minutes = total_seconds // 60
+seconds = total_seconds % 60
 
 # Output total cooking time
 print(f'Total cooking time is {minutes} minutes and {seconds} seconds.')
