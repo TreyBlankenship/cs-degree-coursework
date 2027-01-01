@@ -38,4 +38,4 @@ Python files are lowercase following PEP 8's module naming. Java and C# files ar
 | CSE 1322L | Programming Problem Solving II Lab | Java and C# | Spring 2027 |
 
 ## Notes
-* CSE 1321L was rewritten in December 2026, after I had already completed the course. Everything else is the work I submitted for the class.
+* CSE 1321L was rewritten in December 2026 through January 2027, after I had already completed the course. Everything else is the work I submitted for the class.
